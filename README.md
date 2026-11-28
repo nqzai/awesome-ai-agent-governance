@@ -93,6 +93,7 @@ A governed agent runs with least-privilege tool access, an immutable audit trail
 - [HiddenLayer](https://hiddenlayer.com/) - AI detection and response platform. Monitors AI models for adversarial attacks, data extraction attempts, and policy violations.
 - [Datadog LLM Observability](https://www.datadoghq.com/product/llm-observability/) - Production monitoring for LLM applications: latency, cost, quality scoring, and trace capture integrated with existing Datadog infrastructure.
 - [Patronus AI](https://www.patronus.ai/) - Automated evaluation and monitoring for LLMs in production. Detects hallucinations, toxicity, PII leakage, and custom policy violations.
+- [Runledge](https://runledge.com) - Approval gate for AI agents in production. Rules check every action before it runs; risky actions are Held for human approval (email, Slack, Teams) and every decision is recorded in a signed ledger. REST API and hosted MCP server; shadow mode for testing policies before enforcing. Free Developer plan.
 
 ---
 
